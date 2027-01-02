@@ -7,7 +7,7 @@ I am a student at the University of Central Oklahoma studying Computer Engineeri
 ## Skills:
 ### Languages:
 <!-- ![Languages](https://go-skill-icons.vercel.app/api/icons?i=c,cpp,cs,python,matlab,html,css,bash) Link was not working as of 19/12/26 -->
-[![Languages](https://skillicons.dev/icons?i=c,cpp,cs,python,matlab,html,css,bash)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=c,cpp,cs,python,matlab,latex,html,css,bash)](https://skillicons.dev)
 ### Tools:
 ![Tools](https://skillicons.dev/icons?i=unity,godot,git,github,docker,cloudflare,dotnet,mysql,linux,bsd)
 
